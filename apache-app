@@ -1,0 +1,5 @@
+<!DOCTYPE html>
+<html>
+<head><title>My Apache App</title></head>
+<body><h1>Deployed successfully via Jenkins!</h1></body>
+</html>
